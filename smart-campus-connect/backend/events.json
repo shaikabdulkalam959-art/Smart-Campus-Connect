@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Welcome Week",
+    "description": "Orientation week for new students with campus tours and introductions.",
+    "date": "2024-09-01",
+    "venue": "Student Center"
+  },
+  {
+    "id": 2,
+    "title": "Career Fair",
+    "description": "Meet with potential employers and learn about internship opportunities.",
+    "date": "2024-10-15",
+    "venue": "Gymnasium"
+  },
+  {
+    "id": 3,
+    "title": "Campus Study Jam",
+    "description": "Drop in for quiet study tables, peer-led calculus and physics review, and a short break with refreshments. Bring your notes or join a group.",
+    "date": "2026-12-06",
+    "venue": "Central Library, Level 2 · 2:00 PM–6:00 PM",
+    "createdBy": "faculty"
+  },
+  {
+    "id": 4,
+    "title": "Winter Campus Fair",
+    "description": "Explore student club booths, live music, local food, and creative workshops. All students and faculty are welcome; no registration is needed.",
+    "date": "2026-12-12",
+    "venue": "Main Quad · 4:00 PM–8:00 PM",
+    "createdBy": "faculty"
+  }
+]

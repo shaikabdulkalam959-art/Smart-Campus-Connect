@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Library seating shortage",
+    "category": "facility",
+    "description": "Not enough seating available during peak exam periods.",
+    "status": "In Progress"
+  },
+  {
+    "id": 2,
+    "title": "Meal plan options",
+    "category": "food",
+    "description": "Request for more vegetarian options in the cafeteria.",
+    "status": "Pending"
+  }
+]

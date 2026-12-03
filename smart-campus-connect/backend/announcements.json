@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "title": "Final Exam Schedule",
+    "content": "Final exams will be held from December 15-20. Please check your course schedules for specific times and locations.",
+    "category": "academic",
+    "date": "2024-12-01"
+  },
+  {
+    "id": 2,
+    "title": "Library Hours Update",
+    "content": "The campus library will have extended hours during exam week: 8 AM - 11 PM daily.",
+    "category": "general",
+    "date": "2024-12-01"
+  },
+  {
+    "id": 3,
+    "title": "Course Registration",
+    "content": "Spring semester course registration opens on January 10. Please see your academic advisor for assistance.",
+    "category": "academic",
+    "date": "2024-12-01"
+  },
+  {
+    "id": 4,
+    "title": "Today: Library study spaces and hours",
+    "content": "Thursday, December 3: the Central Library is open until 10:00 PM. Quiet study seating is available on Level 2; group rooms can be reserved at the library desk.",
+    "category": "general",
+    "date": "2026-12-03",
+    "createdBy": "faculty"
+  },
+  {
+    "id": 5,
+    "title": "Today: Exam preparation drop-in",
+    "content": "Faculty tutors are available today from 3:00 PM to 5:00 PM in Learning Commons Room 104 for calculus and physics questions. Bring your course notes and practice problems.",
+    "category": "academic",
+    "date": "2026-12-03",
+    "createdBy": "faculty"
+  }
+]

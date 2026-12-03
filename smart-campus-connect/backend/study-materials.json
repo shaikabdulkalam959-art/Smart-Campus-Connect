@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "subject": "Mathematics",
+    "title": "Calculus Study Guide",
+    "uploaded": "2024-11-15",
+    "notes": "Limits: evaluate direct substitution first; if it gives 0/0, factor and simplify. Derivatives: use the power rule d(x^n)/dx = nx^(n-1), then apply the product, quotient, or chain rule as needed. Integrals reverse differentiation; always add the constant of integration."
+  },
+  {
+    "id": 2,
+    "subject": "Physics",
+    "title": "Thermodynamics Notes",
+    "uploaded": "2024-11-20",
+    "notes": "First law: change in internal energy equals heat added to the system minus work done by the system (ΔU = Q − W). For an ideal gas, PV = nRT. Keep temperature in kelvin and show units at every step."
+  },
+  {
+    "id": 3,
+    "subject": "Computer Science",
+    "title": "Python Programming Basics",
+    "uploaded": "2024-11-25",
+    "notes": "Quick review: use lists for ordered collections, dictionaries for key/value lookups, and functions to reuse logic. Remember that range() excludes its stop value. Test boundary cases and use descriptive variable names."
+  },
+  {
+    "id": 4,
+    "subject": "Mathematics",
+    "title": "Linear Algebra Revision Notes",
+    "uploaded": "2026-12-03",
+    "notes": "Today's revision: row-reduce a matrix to solve a system, find rank from the number of pivots, and use det(A) ≠ 0 to identify an invertible square matrix. For eigenvalues solve det(A − λI) = 0, then substitute each λ into (A − λI)v = 0.",
+    "createdBy": "faculty"
+  },
+  {
+    "id": 5,
+    "subject": "Computer Science",
+    "title": "Data Structures: Exam Checklist",
+    "uploaded": "2026-12-03",
+    "notes": "Compare the trade-offs: arrays provide O(1) indexed access; linked lists make local insertions inexpensive; stacks are LIFO; queues are FIFO; hash tables offer average O(1) lookup. Be ready to trace each operation and state its time complexity.",
+    "createdBy": "faculty"
+  }
+]
